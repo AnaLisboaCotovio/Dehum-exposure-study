@@ -1,0 +1,5 @@
+# Include everything in the potato package folder
+recursive-include potato *.py *.html *.css *.js *.gif *.woff2 *.yaml *.json
+recursive-include potato/base_html/examples *.html
+recursive-include potato/templates *.html
+recursive-include potato/static *.*

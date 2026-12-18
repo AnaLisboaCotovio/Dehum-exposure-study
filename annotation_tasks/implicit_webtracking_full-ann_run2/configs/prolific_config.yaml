@@ -1,0 +1,6 @@
+{
+    "token": ADD_TOKEN,
+    "study_id": ADD_ID,
+    "max_concurrent_sessions": 10,
+    "workload_checker_period": 60
+}

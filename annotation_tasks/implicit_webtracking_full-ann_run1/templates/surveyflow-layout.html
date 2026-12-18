@@ -1,0 +1,282 @@
+<style>
+
+  .container-fluid {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 1500px; 
+}
+    .spanni {
+        border-width: 3px;
+        border-style: solid;
+        border: 2px solid black;
+        position: relative;
+        border-radius: 5px;
+        padding: 2px 5px;
+        background-color: rgb(230, 25, 75, 0.25);
+    }
+
+    .spanni_target {
+      border-width: 3px;
+      border-style: solid;
+      border: 2px solid black;
+      position: relative;
+      border-radius: 5px;
+      padding: 2px 5px;
+      background-color: rgb(145, 30, 180,0.25);
+  }
+
+  .spanni_moral {
+    border-width: 3px;
+    border-style: solid;
+    border: 2px solid black;
+    position: relative;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(245, 130, 48,0.25);
+}
+
+.spanni_rigid {
+    border-width: 3px;
+    border-style: solid;
+    border: 2px solid black;
+    position: relative;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(245, 130, 48,0.25);
+}
+
+.spanni_passive {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(60, 180, 75,0.25);
+}
+
+.spanni_superficial {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(255, 225, 25,0.25);
+}
+
+.spanni_fungible {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(0, 130, 200,0.25);
+}
+
+.spanni_coarse{
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(60, 180, 75, 0.25);
+}
+
+.spanni_irrational {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(60, 180, 75,0.25);
+}
+
+.spanni_unintelligent {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(255, 225, 25,0.25);
+}
+
+.spanni_child {
+  border-width: 3px;
+  border-style: solid;
+  border: 2px solid black;
+  position: relative;
+  border-radius: 5px;
+  padding: 2px 5px;
+  background-color: rgb(0, 130, 200,0.25);
+}
+
+.spanni_label_coarse {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(60, 180, 75);
+  text-align: center;
+}
+
+
+.spanni_label_child {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(0, 130, 200);
+  text-align: center;
+}
+
+
+.spanni_label_unintelligent {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(255, 225, 25);
+  text-align: center;
+}
+
+
+.spanni_label_irrational {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(60, 180, 75);
+  text-align: center;
+}
+
+
+.spanni_label_moral {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(245, 130, 48);
+  text-align: center;
+}
+
+.spanni_label_fungible {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(0, 130, 200);
+  text-align: center;
+}
+
+
+.spanni_label_superficial{
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(255, 225, 25);
+  text-align: center;
+}
+
+
+.spanni_label_passive {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(60, 180, 75);
+  text-align: center;
+}
+
+
+.spanni_label_rigid {
+  position: absolute;
+  top: -12px;
+  left: 2px;
+  font-size: 7px;
+  padding: 1px 1px;
+  border-radius: 3px;
+  background-color: white;
+  border: 2px solid rgb(245, 130, 48);
+  text-align: center;
+}
+
+    .spanni_label {
+        position: absolute;
+        top: -12px;
+        left: 2px;
+        font-size: 7px;
+        padding: 1px 1px;
+        border-radius: 3px;
+        background-color: white;
+        border: 2px solid red;
+        text-align: center;
+    }
+
+    .spanni_label_target {
+      position: absolute;
+      top: -12px;
+      left: 2px;
+      font-size: 7px;
+      padding: 1px 1px;
+      border-radius: 3px;
+      background-color: white;
+      border: 2px solid rgb(145, 30, 180);
+      text-align: center;
+  }
+</style>
+
+<div class="row">
+  <div class="col-md-12">
+    <div class="row">
+      <div class="col-md-12">
+        <div name="context_text" class="instance">
+          <div name="instance_text">
+            {{instance | safe}}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div style="height: 15px;" />
+    
+  </div>
+  <div class="col-md-12">
+    <div class="annotation_schema">
+      {{annotation_schematic}}
+    </div>
+  </div>
+</div>
