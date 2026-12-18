@@ -1,0 +1,103 @@
+Nh = {
+    "high-neg_fb_explicit": 314764,
+    "low-neg_fb_explicit-animalistic": 604,
+    "low-neg_fb_explicit-mechanistic": 712,
+    "low-pos_fb_explicit-animalistic": 393,
+    "low-pos_fb_explicit-mechanistic": 248,
+    "high-pos_fb_explicit-animalistic": 514,
+    "high-pos_fb_explicit-mechanistic": 147,
+
+    "high-neg_fb_implicit": 306498,
+    "low-neg_fb_implicit-animalistic": 6228,
+    "low-neg_fb_implicit-mechanistic": 5413,
+    "low-pos_fb_implicit-animalistic": 1047,
+    "low-pos_fb_implicit-mechanistic": 361,
+    "high-pos_fb_implicit-animalistic": 237,
+    "high-pos_fb_implicit-mechanistic": 79,
+
+
+    "high-neg_tt_explicit": 188171,
+    "low-neg_tt_explicit-animalistic": 1449,
+    "low-neg_tt_explicit-mechanistic": 2038,
+    "low-pos_tt_explicit-animalistic": 944,
+    "low-pos_tt_explicit-mechanistic": 1018,
+    "high-pos_tt_explicit-animalistic": 1370,
+    "high-pos_tt_explicit-mechanistic": 559,
+
+    "high-neg_tt_implicit": 149602,
+    "low-neg_tt_implicit-animalistic": 29206,
+    "low-neg_tt_implicit-mechanistic": 15787,
+    "low-pos_tt_implicit-animalistic": 8743,
+    "low-pos_tt_implicit-mechanistic": 1220,
+    "high-pos_tt_implicit-animalistic": 1769,
+    "high-pos_tt_implicit-mechanistic": 84,
+
+
+    "high-neg_news_explicit": 2602814,
+    "low-neg_news_explicit-animalistic": 3303,
+    "low-neg_news_explicit-mechanistic": 19630,
+    "low-pos_news_explicit-animalistic": 2148,
+    "low-pos_news_explicit-mechanistic": 10899,
+    "high-pos_news_explicit-animalistic": 2646,
+    "high-pos_news_explicit-mechanistic": 2522,
+
+    "high-neg_news_implicit": 2577230,
+    "low-neg_news_implicit-animalistic": 37098,
+    "low-neg_news_implicit-mechanistic": 29036,
+    "low-pos_news_implicit-animalistic": 2209,
+    "low-pos_news_implicit-mechanistic": 2801,
+    "high-pos_news_implicit-animalistic": 409,
+    "high-pos_news_implicit-mechanistic": 153,
+}
+
+nh = {
+    "high-neg_fb_explicit": 97,
+    "low-neg_fb_explicit-animalistic": 40,
+    "low-neg_fb_explicit-mechanistic": 41,
+    "low-pos_fb_explicit-animalistic": 78,
+    "low-pos_fb_explicit-mechanistic": 73,
+    "high-pos_fb_explicit-animalistic": 75,
+    "high-pos_fb_explicit-mechanistic": 79,
+
+    "high-neg_fb_implicit": 97,
+    "low-neg_fb_implicit-animalistic": 41,
+    "low-neg_fb_implicit-mechanistic": 38,
+    "low-pos_fb_implicit-animalistic": 73,
+    "low-pos_fb_implicit-mechanistic": 78,
+    "high-pos_fb_implicit-animalistic": 87,
+    "high-pos_fb_implicit-mechanistic": 79,
+
+
+    "high-neg_tt_explicit": 87,
+    "low-neg_tt_explicit-animalistic": 38,
+    "low-neg_tt_explicit-mechanistic": 34,
+    "low-pos_tt_explicit-animalistic": 75,
+    "low-pos_tt_explicit-mechanistic": 65,
+    "high-pos_tt_explicit-animalistic": 77,
+    "high-pos_tt_explicit-mechanistic": 75,
+
+    "high-neg_tt_implicit": 93,
+    "low-neg_tt_implicit-animalistic": 34,
+    "low-neg_tt_implicit-mechanistic": 36,
+    "low-pos_tt_implicit-animalistic": 77,
+    "low-pos_tt_implicit-mechanistic": 75,
+    "high-pos_tt_implicit-animalistic": 86,
+    "high-pos_tt_implicit-mechanistic": 84,
+
+
+    "high-neg_news_explicit": 96,
+    "low-neg_news_explicit-animalistic": 35,
+    "low-neg_news_explicit-mechanistic": 48,
+    "low-pos_news_explicit-animalistic": 85,
+    "low-pos_news_explicit-mechanistic": 94,
+    "high-pos_news_explicit-animalistic": 83,
+    "high-pos_news_explicit-mechanistic": 88,
+
+    "high-neg_news_implicit": 98,
+    "low-neg_news_implicit-animalistic": 43,
+    "low-neg_news_implicit-mechanistic": 42,
+    "low-pos_news_implicit-animalistic": 76,
+    "low-pos_news_implicit-mechanistic": 85,
+    "high-pos_news_implicit-animalistic": 78,
+    "high-pos_news_implicit-mechanistic": 77,
+}

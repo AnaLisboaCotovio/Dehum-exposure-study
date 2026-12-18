@@ -1,0 +1,53 @@
+"setting","dimension","variable","group","coefficient","ci_lower","ci_upper"
+"with_activity","explicit","sex_normalised","Sociodemographics",0.0448587064461359,-0.0338410177102872,0.123558430602559
+"with_activity","explicit","age_normalised","Sociodemographics",0.170933914728713,-2.00002470331639e-05,0.341887829704459
+"with_activity","explicit","education_normalised","Sociodemographics",0.030909643549905,-0.0818535032322348,0.143672790332045
+"with_activity","explicit","east-west_normalised","Sociodemographics",0.0295559697918897,-0.0340182161533118,0.0931301557370911
+"with_activity","explicit","political-ideology_normalised","Political characteristics",0.0213024263539233,-0.232952578334713,0.27555743104256
+"with_activity","explicit","political-extremism_normalised","Political characteristics",-0.0981028916965845,-0.291552169029338,0.0953463856361687
+"with_activity","explicit","political-interest_normalised","Political characteristics",-0.0584790910223773,-0.267266050081228,0.150307868036474
+"with_activity","explicit","satisfaction-with-democracy_normalised","Political characteristics",0.144396560135077,-0.0535496847343909,0.342342805004545
+"with_activity","explicit","polarisation-towards-migrants_normalised","Sociopolitical attitudes",0.0585232012464969,-0.103615829078991,0.220662231571985
+"with_activity","explicit","polarisation-towards-lgbtq+_normalised","Sociopolitical attitudes",-0.0236207214819611,-0.129242386416789,0.0820009434528672
+"with_activity","explicit","polarisation-towards-blm_normalised","Sociopolitical attitudes",0.10637373210751,-0.111825661745367,0.324573125960386
+"with_activity","explicit","polarisation-towards-scientists_normalised","Sociopolitical attitudes",-0.162690567439338,-0.372720502786875,0.0473393679082002
+"with_activity","explicit","distrust-in-politicians_normalised","Sociopolitical attitudes",0.173439592747205,-0.017386994925023,0.364266180419433
+"with_activity","implicit","sex_normalised","Sociodemographics",0.016953229131548,-0.0714402129988605,0.105346671261957
+"with_activity","implicit","age_normalised","Sociodemographics",0.0938165024078507,-0.124765346570002,0.312398351385704
+"with_activity","implicit","education_normalised","Sociodemographics",0.0669313064089695,-0.0353402740421595,0.169202886860098
+"with_activity","implicit","east-west_normalised","Sociodemographics",-0.0169491032370045,-0.0989481026786369,0.0650498962046278
+"with_activity","implicit","political-ideology_normalised","Political characteristics",-0.123379167559549,-0.416907342063093,0.170149006943994
+"with_activity","implicit","political-extremism_normalised","Political characteristics",-0.124295297660424,-0.350390640348331,0.101800045027484
+"with_activity","implicit","political-interest_normalised","Political characteristics",0.168524113411061,-0.045238542101867,0.382286768923988
+"with_activity","implicit","satisfaction-with-democracy_normalised","Political characteristics",0.228407236325219,0.0655877844230482,0.39122668822739
+"with_activity","implicit","polarisation-towards-migrants_normalised","Sociopolitical attitudes",-0.360362876763596,-0.58156709486463,-0.139158658662562
+"with_activity","implicit","polarisation-towards-lgbtq+_normalised","Sociopolitical attitudes",-0.128199887552393,-0.272295892710206,0.0158961176054196
+"with_activity","implicit","polarisation-towards-blm_normalised","Sociopolitical attitudes",0.257676771719031,0.0881939190769562,0.427159624361106
+"with_activity","implicit","polarisation-towards-scientists_normalised","Sociopolitical attitudes",0.104420385100396,-0.130701298815915,0.339542069016706
+"with_activity","implicit","distrust-in-politicians_normalised","Sociopolitical attitudes",0.0763213398362446,-0.0989892622209396,0.251631941893429
+"without_activity","explicit","sex_normalised","Sociodemographics",0.0464429201927633,-0.0322200452085723,0.125105885594099
+"without_activity","explicit","age_normalised","Sociodemographics",0.178373073881807,0.000252017843862445,0.356494129919752
+"without_activity","explicit","education_normalised","Sociodemographics",0.0271479108082817,-0.0848212472232781,0.139117068839841
+"without_activity","explicit","east-west_normalised","Sociodemographics",0.0362613011703164,-0.0282138676367873,0.10073646997742
+"without_activity","explicit","political-ideology_normalised","Political characteristics",0.0246076023288981,-0.22960683063016,0.278822035287956
+"without_activity","explicit","political-extremism_normalised","Political characteristics",-0.0962400945573084,-0.28939131746123,0.0969111283466135
+"without_activity","explicit","political-interest_normalised","Political characteristics",-0.0599391550365396,-0.268914462314391,0.149036152241311
+"without_activity","explicit","satisfaction-with-democracy_normalised","Political characteristics",0.143607415639723,-0.0554912628419993,0.342706094121446
+"without_activity","explicit","polarisation-towards-migrants_normalised","Sociopolitical attitudes",0.0520892031543344,-0.110546785666074,0.214725191974743
+"without_activity","explicit","polarisation-towards-lgbtq+_normalised","Sociopolitical attitudes",-0.0232447182451373,-0.129809433196757,0.0833199967064823
+"without_activity","explicit","polarisation-towards-blm_normalised","Sociopolitical attitudes",0.112937599246936,-0.105157881200377,0.331033079694249
+"without_activity","explicit","polarisation-towards-scientists_normalised","Sociopolitical attitudes",-0.158215394589647,-0.372061994712306,0.0556312055330119
+"without_activity","explicit","distrust-in-politicians_normalised","Sociopolitical attitudes",0.178796829163939,-0.0132003220989508,0.37079398042683
+"without_activity","implicit","sex_normalised","Sociodemographics",0.0152045361558642,-0.0732175966841288,0.103626668995857
+"without_activity","implicit","age_normalised","Sociodemographics",0.0836507211067975,-0.126483411045751,0.293784853259346
+"without_activity","implicit","education_normalised","Sociodemographics",0.0717395877788831,-0.0260979244106443,0.16957709996841
+"without_activity","implicit","east-west_normalised","Sociodemographics",-0.0253477470159757,-0.10295312722695,0.052257633194999
+"without_activity","implicit","political-ideology_normalised","Political characteristics",-0.127500547924842,-0.421151592767177,0.166150496917494
+"without_activity","implicit","political-extremism_normalised","Political characteristics",-0.12729306005354,-0.356761321064346,0.102175200957265
+"without_activity","implicit","political-interest_normalised","Political characteristics",0.169484290156364,-0.0417083548695053,0.380676935182234
+"without_activity","implicit","satisfaction-with-democracy_normalised","Political characteristics",0.229475321762105,0.0685125272964492,0.390438116227761
+"without_activity","implicit","polarisation-towards-migrants_normalised","Sociopolitical attitudes",-0.351997214798428,-0.569732987707029,-0.134261441889827
+"without_activity","implicit","polarisation-towards-lgbtq+_normalised","Sociopolitical attitudes",-0.127412161771737,-0.268992287152221,0.0141679636087469
+"without_activity","implicit","polarisation-towards-blm_normalised","Sociopolitical attitudes",0.248094999309096,0.0895782024460971,0.406611796172096
+"without_activity","implicit","polarisation-towards-scientists_normalised","Sociopolitical attitudes",0.0988709564123531,-0.133334707609315,0.331076620434021
+"without_activity","implicit","distrust-in-politicians_normalised","Sociopolitical attitudes",0.0695444827378337,-0.0997993374503748,0.238888302926042
